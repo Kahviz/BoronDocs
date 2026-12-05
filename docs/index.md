@@ -13,6 +13,13 @@ This is the official documentation for BoronEngine.
 # Security
 Read [Security](security/security.md)
 
+# System Requirements
+
+- Windows 10 or newer
+- GPU supporting DirectX 11 or Vulkan
+- 64-bit processor
+- Minimum 4 GB RAM (recommended 8 GB)
+
 # Features
 
 - Two rendering backends: Vulkan and DirectX11 -Rasterizing only graphics
@@ -23,6 +30,19 @@ Read [Security](security/security.md)
 - STB Image for icon and texture loading
 - Input system
 - Discord rich presence
+
+# Roadmap
+
+- [ ] BoronGui
+- [ ] BoronAsset
+- [ ] Linux support
+- [ ] Improved rendering pipeline
+- [ ] Better editor workflow
+- [X] Performance improvements
+
+# License
+
+See the LICENSE file for information about the project's license at [here](https://github.com/Kahviz/BoronGameEngine/blob/master/LICENSE.txt)
 
 # Contact
 
