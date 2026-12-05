@@ -24,6 +24,16 @@ Read [Security](security/security.md)
 - Input system
 - Discord rich presence
 
+# Contact
+
+Discord: kahviz_
+
+Website: https://boronengine.netlify.app/
+
+Temp mail: Kahviz@proton.me (Gonna be changed in future)
+
+You can also join the BoronEngine Discord server through the website.
+
 # Support the Project
 
 - Star this repository – it helps a lot!
