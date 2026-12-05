@@ -15,10 +15,11 @@ Read [Security](security/security.md)
 
 # System Requirements
 
+Minimum Requirements
 - Windows 10 or newer
-- GPU supporting DirectX 11 or Vulkan
+- DirectX 11 on Windows 10
 - 64-bit processor
-- Minimum 4 GB RAM (recommended 8 GB)
+- 4 GB RAM
 
 # Features
 
