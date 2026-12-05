@@ -25,3 +25,5 @@ nav:
       - Requirements: getting-started/requirements.md
       - Downloading the .exe: getting-started/download.md
       - Downloading the source code: getting-started/source-code.md
+  - Security:
+      - Security: security/security.md
