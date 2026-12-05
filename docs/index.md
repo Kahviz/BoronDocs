@@ -12,3 +12,14 @@ This is the official documentation for BoronEngine.
 
 # Security
 Read [Security](security/security.md)
+
+# Features
+
+- Two rendering backends: Vulkan and DirectX11 -Rasterizing only graphics
+- Windows support (Linux coming later)
+- Asset loading via Assimp (In futuru im gonna be replacing it with maybe BoronAsset) 
+- Controller input with SDL3 (rumble support)
+- ImGui for tools (BoronGui in progress)
+- STB Image for icon and texture loading
+- Input system
+- Discord rich presence
